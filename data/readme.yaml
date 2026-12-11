@@ -10,8 +10,8 @@ sections:
       description: ANARI Software Development Kit for 3D rendering and visualization.
       github: KhronosGroup/ANARI-SDK
       _meta:
-        stars: 305
-        last_commit: '2026-10-15'
+        stars: 310
+        last_commit: '2026-12-03'
         license: Apache-2.0
         language: C++
     - name: bgfx
@@ -20,8 +20,8 @@ sections:
         style library.
       github: bkaradzic/bgfx
       _meta:
-        stars: 17562
-        last_commit: '2026-10-15'
+        stars: 17723
+        last_commit: '2026-12-10'
         license: BSD-2-Clause
         language: C++
     - name: Diligent Engine
@@ -29,8 +29,8 @@ sections:
       description: Modern cross-platform low-level graphics library.
       github: DiligentGraphics/DiligentEngine
       _meta:
-        stars: 4472
-        last_commit: '2026-10-05'
+        stars: 4546
+        last_commit: '2026-12-02'
         license: Apache-2.0
         language: Batchfile
     - name: Easy3D
@@ -38,8 +38,8 @@ sections:
         and rendering 3D data
       github: LiangliangNan/Easy3D
       _meta:
-        stars: 1656
-        last_commit: '2026-08-27'
+        stars: 1672
+        last_commit: '2026-12-10'
         license: GPL-3.0
         language: C++
     - name: Falcor
@@ -47,7 +47,7 @@ sections:
       description: Real-time rendering framework designed specifically for rapid prototyping.
       github: NVIDIAGameWorks/Falcor
       _meta:
-        stars: 3256
+        stars: 3290
         last_commit: '2026-09-21'
         license: Other
         language: C++
@@ -56,8 +56,8 @@ sections:
       description: Real-time physically based rendering engine.
       github: google/filament
       _meta:
-        stars: 20608
-        last_commit: '2026-10-15'
+        stars: 20863
+        last_commit: '2026-12-11'
         license: Apache-2.0
         language: C++
     - '* [Irrlicht](https://irrlicht.sourceforge.io/) - The Irrlicht Engine is an
@@ -69,8 +69,8 @@ sections:
         visualization.
       github: mosra/magnum
       _meta:
-        stars: 5220
-        last_commit: '2026-10-07'
+        stars: 5240
+        last_commit: '2026-12-08'
         license: Other
         language: C++
     - name: OGRE3D
@@ -78,8 +78,8 @@ sections:
       description: Scene-oriented flexible 3D engine written in C++.
       github: OGRECave/ogre
       _meta:
-        stars: 4675
-        last_commit: '2026-10-14'
+        stars: 4717
+        last_commit: '2026-12-10'
         license: MIT
         language: C++
     - name: OpenSceneGraph
@@ -87,8 +87,8 @@ sections:
       description: High performance 3D graphics toolkit.
       github: openscenegraph/OpenSceneGraph
       _meta:
-        stars: 3619
-        last_commit: '2022-12-01'
+        stars: 3638
+        last_commit: '2026-11-09'
         license: Other
         language: C++
     - '* [OptiX](https://developer.nvidia.com/optix) - Application framework for achieving
@@ -99,7 +99,7 @@ sections:
       description: A convenience/productivity-oriented library on top of OptiX
       github: owl-project/owl
       _meta:
-        stars: 259
+        stars: 260
         last_commit: '2025-10-24'
         license: Apache-2.0
         language: C++
@@ -108,16 +108,16 @@ sections:
       description: Ray tracing based rendering engine for high-fidelity visualization.
       github: ospray/OSPRay
       _meta:
-        stars: 1102
-        last_commit: '2026-10-02'
+        stars: 1111
+        last_commit: '2026-12-08'
         license: Apache-2.0
         language: C++
     - name: Pangolin
       description: lightweight and portable utility libraries for prototyping 3D.
       github: stevenlovegrove/Pangolin
       _meta:
-        stars: 2750
-        last_commit: '2026-08-19'
+        stars: 2765
+        last_commit: '2026-12-10'
         license: MIT
         language: C++
     - name: Polyscope
@@ -125,8 +125,8 @@ sections:
       description: Prototyping-oriented UI for geometric algorithms.
       github: nmwsharp/polyscope
       _meta:
-        stars: 2217
-        last_commit: '2026-09-06'
+        stars: 2235
+        last_commit: '2026-12-07'
         license: MIT
         language: C++
     - name: RAMSES
@@ -134,7 +134,7 @@ sections:
       description: 3D engine designed for embedded real-time and distributed rendering
       github: bmwcarit/ramses
       _meta:
-        stars: 382
+        stars: 384
         last_commit: '2024-06-12'
         license: Other
         language: C++
@@ -151,7 +151,7 @@ sections:
       description: Cross-platform rendering framework.
       github: ConfettiFX/The-Forge
       _meta:
-        stars: 5687
+        stars: 5898
         last_commit: '2026-08-27'
         license: Apache-2.0
         language: C++
@@ -160,8 +160,8 @@ sections:
       description: Vulkan & C++17 based Scene Graph Project
       github: vsg-dev/VulkanSceneGraph
       _meta:
-        stars: 1820
-        last_commit: '2026-10-11'
+        stars: 1850
+        last_commit: '2026-12-05'
         license: MIT
         language: C++
     - ''
@@ -175,7 +175,7 @@ sections:
         graphics simple but still have the power to draw exactly what you want.
       github: asny/three-d
       _meta:
-        stars: 1680
+        stars: 1694
         last_commit: '2026-06-24'
         license: MIT
         language: Rust
@@ -187,8 +187,8 @@ sections:
         WebGPU integration in Firefox, Servo, and Deno.
       github: gfx-rs/wgpu
       _meta:
-        stars: 18294
-        last_commit: '2026-10-14'
+        stars: 18782
+        last_commit: '2026-12-10'
         license: Apache-2.0
         language: Rust
     - ''
@@ -201,8 +201,8 @@ sections:
     description: Simple C++ geometry processing library.
     github: libigl/libigl
     _meta:
-      stars: 5104
-      last_commit: '2026-09-04'
+      stars: 5139
+      last_commit: '2026-12-04'
       license: GPL-3.0
       language: C++
   - ''
@@ -215,8 +215,8 @@ sections:
       description: Vulkan backend, modern renderer, scripting, physics and more
       github: godlikepanos/anki-3d-engine
       _meta:
-        stars: 1625
-        last_commit: '2026-08-31'
+        stars: 1635
+        last_commit: '2026-12-09'
         license: Other
         language: C++
     - '* [CRYENGINE](https://www.cryengine.com/)'
@@ -225,8 +225,8 @@ sections:
       description: Multi-platform 2D and 3D game engine.
       github: godotengine/godot
       _meta:
-        stars: 118437
-        last_commit: '2026-10-15'
+        stars: 121894
+        last_commit: '2026-12-10'
         license: MIT
         language: C++
     - '* [Lumberyard](https://aws.amazon.com/lumberyard/) - Free game engine with
@@ -236,8 +236,8 @@ sections:
       description: Open source 3D Game Engine.
       github: nem0/lumixengine
       _meta:
-        stars: 3895
-        last_commit: '2026-10-14'
+        stars: 3926
+        last_commit: '2026-11-28'
         license: MIT
         language: C++
     - name: O3DE
@@ -245,8 +245,8 @@ sections:
       description: Real-time 3D development engine.
       github: o3de/o3de
       _meta:
-        stars: 9752
-        last_commit: '2026-10-14'
+        stars: 9986
+        last_commit: '2026-12-08'
         license: Other
         language: C++
     - name: Overload
@@ -254,8 +254,8 @@ sections:
       description: Game engine inspired by industry standards.
       github: adriengivry/Overload
       _meta:
-        stars: 2495
-        last_commit: '2026-10-05'
+        stars: 2516
+        last_commit: '2026-11-22'
         license: MIT
         language: C++
     - name: raylib
@@ -263,8 +263,8 @@ sections:
       description: A simple and easy-to-use library to enjoy videogames programming.
       github: raysan5/raylib
       _meta:
-        stars: 35188
-        last_commit: '2026-10-15'
+        stars: 35955
+        last_commit: '2026-12-10'
         license: Zlib
         language: C
     - name: Rootex
@@ -272,7 +272,7 @@ sections:
       description: Advanced C++ 3D game engine.
       github: sdslabs/Rootex
       _meta:
-        stars: 235
+        stars: 236
         last_commit: '2023-08-24'
         license: Other
         language: C++
@@ -284,12 +284,12 @@ sections:
       description: C++ game engine focusing on modern rendering techniques.
       github: turanszkij/WickedEngine
       _meta:
-        stars: 7293
-        last_commit: '2026-10-15'
+        stars: 7412
+        last_commit: '2026-12-10'
         license: MIT
         language: C++
     - ''
     - '> :lock:: needs sign-up to access code.'
     - ''
     sections: []
-as_of: '2026-10-15'
+as_of: '2026-12-11'
