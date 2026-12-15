@@ -60,7 +60,7 @@ sections:
         last_commit: '2026-10-15'
         license: Apache-2.0
         language: C++
-    - '* [Irrlicht](https://irrlicht.sourceforge.io/) - The Irrlicht Engine is an
+    - '* [Irrlicht](http://web.archive.org/web/20261205104602/https://irrlicht.sourceforge.io/) - The Irrlicht Engine is an
       open source realtime 3D engine written in C++. It is a cross-platform library,
       using D3D, OpenGL and its own software renderers.'
     - name: Magnum
@@ -104,7 +104,7 @@ sections:
         license: Apache-2.0
         language: C++
     - name: OSPRay
-      url: https://www.ospray.org/
+      url: https://ospray.org/
       description: Ray tracing based rendering engine for high-fidelity visualization.
       github: ospray/OSPRay
       _meta:
