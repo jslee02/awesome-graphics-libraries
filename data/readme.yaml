@@ -169,7 +169,10 @@ sections:
   - title: Rust
     content:
     - ''
-    - name: three-d
+    - name: Bevy
+      description: A refreshingly simple data-driven game engine built in Rust
+      github: bevyengine/bevy
+      - name: three-d
       url: https://github.com/asny/three-d/
       description: An OpenGL/WebGL/OpenGL ES renderer in Rust which seeks to make
         graphics simple but still have the power to draw exactly what you want.
