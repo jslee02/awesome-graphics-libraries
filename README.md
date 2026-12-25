@@ -34,6 +34,7 @@ A curated list of C++ graphics libraries
 * 🟢 Pangolin - lightweight and portable utility libraries for prototyping 3D. [⭐ 2.8k](https://github.com/stevenlovegrove/Pangolin)
 * 🟢 [Polyscope](http://polyscope.run/) - Prototyping-oriented UI for geometric algorithms. [⭐ 2.2k](https://github.com/nmwsharp/polyscope)
 * 🔴 [RAMSES](https://ramses3d.org) - 3D engine designed for embedded real-time and distributed rendering [⭐ 382](https://github.com/bmwcarit/ramses)
+* [RaySynapse](https://raysynapse.com/) - C++23 renderer for real-time 3D games on Direct3D 12 and WebGPU. [[github](https://github.com/georgevibing/raysynapse)]
 * 🔴 [Taichi](https://taichi.graphics/) - Computer graphics R&D infrastructure [⭐ 413](https://github.com/yuanming-hu/taichi)
 * 🟢 The Forge - Cross-platform rendering framework. [⭐ 5.7k](https://github.com/ConfettiFX/The-Forge)
 * 🟢 [VulkanSceneGraph](https://vsg-dev.github.io/vsg-dev.io/) - Vulkan & C++17 based Scene Graph Project [⭐ 1.8k](https://github.com/vsg-dev/VulkanSceneGraph)
